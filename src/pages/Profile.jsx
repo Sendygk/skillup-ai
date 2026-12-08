@@ -6,10 +6,10 @@ import Layout from '../components/Layout';
 import { domainModel } from '../logic/domainModel';
 
 // Nama pengguna — satu titik perubahan
-const USER_NAME = 'Rayyan';
-const USER_EMAIL = 'rayyan@skillupai.id';
+const USER_NAME = 'Sendy';
+const USER_EMAIL = 'sendy@skillupai.id';
 const USER_LOCATION = 'Indonesia';
-const AVATAR_SEED = 'Rayyan';
+const AVATAR_SEED = 'Sendy';
 
 export default function Profile({ student }) {
   const navigate = useNavigate();

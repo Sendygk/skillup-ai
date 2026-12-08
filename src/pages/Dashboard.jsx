@@ -65,7 +65,7 @@ export default function Dashboard({ student }) {
             <span>Pusat Belajar Personal</span>
           </div>
           <h1 className="text-5xl lg:text-7xl font-black text-white leading-[1.05] tracking-tight">
-            Halo, <span className="accent-text">Rayyan!</span>
+            Halo, <span className="accent-text">Sendy!</span>
           </h1>
           <p className="text-slate-400 mt-5 text-xl max-w-lg font-medium">Keahlian public speaking apa yang ingin Anda kuasai hari ini?</p>
         </div>

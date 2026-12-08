@@ -87,13 +87,13 @@ export default function Layout({ children, student, activePage }) {
            >
               <div className="h-12 w-12 rounded-xl bg-gradient-to-br from-indigo-500/20 to-purple-500/20 p-1 border border-white/10">
                 <img 
-                  src="https://api.dicebear.com/7.x/avataaars/svg?seed=Rayyan" 
-                  alt="Avatar Rayyan" 
+                  src="https://api.dicebear.com/7.x/avataaars/svg?seed=Sendy" 
+                  alt="Avatar Sendy" 
                   className="h-full w-full rounded-lg bg-indigo-900/40"
                 />
               </div>
               <div>
-                <p className="text-sm font-black text-white leading-tight">Rayyan</p>
+                <p className="text-sm font-black text-white leading-tight">Sendy</p>
                 <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest mt-0.5">{student?.level || 'Pengguna'}</p>
               </div>
            </div>
